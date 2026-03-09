@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+    <h1>Welcome!</h1>
+    <form th:action="@{/submit}" th:object="${user}" method="post">
+        <input type="text" th:field="*{name}" placeholder="Enter Name" />
+        <button type="submit">Submit</button>
+    </form>
+</body>
+</html>
